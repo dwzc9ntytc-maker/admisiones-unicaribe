@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admisiones · Universidad del Caribe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="diseno.css">
+</head>
+<body>
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="sidebar" id="sidebar" aria-label="Navegación principal">
+    <div class="brand">
+      <div class="brand-mark">U</div>
+      <div><strong>UNICARIBE</strong><span>Portal de admisiones</span></div>
+    </div>
+    <nav id="nav"></nav>
+    <div class="side-card">
+      <div class="side-card-top"><span>Tu solicitud</span><b data-bind="pct">0%</b></div>
+      <div class="bar"><i data-bind="bar"></i></div>
+      <small>Completa el 100% para poder enviarla.</small>
+    </div>
+  </aside>
+
+  <div class="shell">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Abrir menú"></button>
+      <div class="greet">
+        <h1 id="greet"></h1>
+        <p id="greetSub"></p>
+      </div>
+      <div class="top-actions">
+        <span class="badge" id="statusBadge"></span>
+        <div class="pop-wrap">
+          <button class="icon-btn" id="bellBtn" aria-label="Notificaciones"></button>
+          <div class="popover" id="notifPop" hidden></div>
+        </div>
+        <div class="avatar" id="avatar" title="Tu perfil">A</div>
+      </div>
+    </header>
+    <main id="view" tabindex="-1"></main>
+  </div>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <script src="movimiento.js"></script>
+</body>
+</html>
